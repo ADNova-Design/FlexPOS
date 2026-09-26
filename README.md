@@ -1,21 +1,34 @@
-# FlexPOS - Sistema de Punto de Venta
+# FlexPOS — Sistema de Punto de Venta Offline-First
 
-Sistema de Punto de Venta (POS) inteligente, offline y sin mensualidades, diseñado para pequeños y medianos negocios.
+Sistema de punto de venta multiplataforma para pequeños y medianos negocios. Funciona **100% offline**, con licenciamiento por planes según la licencia que adquiera el cliente: control de inventario, turnos de caja, clientes, estadísticas y bitácora de auditoría.
 
-## 📋 Características Principales
+![FlexPOS — Inicio](screenshots/01-inicio.png)
 
-- **Ventas rápidas**: Interfaz táctil optimizada para cajeros
-- **Control de inventario**: Stock en tiempo real, alertas de bajo stock
-- **Gestión de clientes**: Historial de compras, deuda, límite de crédito
-- **Turnos de caja**: Apertura/cierre ciego con arqueo de efectivo
-- **Múltiples métodos de pago**: Efectivo, transferencia, mixto
-- **Reportes y estadísticas**: Ventas por día/mes, productos más vendidos
-- **Bitácora de auditoría**: Registro completo de acciones del sistema
-- **Actualizaciones automáticas**: Verifica nuevas versiones desde GitHub
-- **100% Offline**: Funciona sin conexión a internet
-- **Multi-arquitectura**: Instalador para Windows 32 y 64 bits
+## ✨ Funcionalidades
 
-## 🎯 Roles de Usuario
+- **Punto de venta rápido** — interfaz táctil optimizada, carrito, descuentos y múltiples métodos de pago (efectivo, transferencia, mixto).
+- **Turnos de caja** — apertura, movimientos y cierre con arqueo de efectivo.
+- **Catálogo de productos** — categorías, precios y control de stock en tiempo real.
+- **Inventario** — entradas, salidas y alertas de stock bajo.
+- **Clientes** — registro con historial de compras, deuda y límite de crédito.
+- **Estadísticas** — ventas por día/mes, categorías y productos más vendidos.
+- **Bitácora** — registro de auditoría de todas las operaciones del sistema.
+
+## 📸 Capturas
+
+| Dashboard | Punto de venta |
+|---|---|
+| ![Dashboard](screenshots/02-dashboard.png) | ![Punto de venta](screenshots/03-punto-de-venta.png) |
+
+| Catálogo | Inventario |
+|---|---|
+| ![Catálogo](screenshots/04-catalogo.png) | ![Inventario](screenshots/05-inventario.png) |
+
+| Estadísticas |
+|---|
+| ![Estadísticas](screenshots/06-estadisticas.png) |
+
+## 🎯 Roles de usuario
 
 | Rol | Accesos |
 |-----|---------|
@@ -25,69 +38,21 @@ Sistema de Punto de Venta (POS) inteligente, offline y sin mensualidades, diseñ
 
 ## 🔧 Instalación
 
-1. Descarga el instalador `FlexPOS Setup 1.0.0.exe` desde [Releases](https://github.com/ADNova-Design/FlexPOS/releases)
+1. Descarga el instalador desde [Releases](https://github.com/AglezDev/FlexPOS/releases)
 2. Ejecuta el instalador como administrador
 3. Sigue el asistente de instalación
-4. Al abrir por primera vez, crea tu usuario administrador (PIN por defecto: 1234)
+4. Al abrir por primera vez, crea tu usuario administrador
 5. Configura los datos de tu negocio en **Ajustes → Negocio**
 
-## 📱 Uso Básico
+## 🛠️ Stack
 
-### Primera configuración
-1. Inicia sesión como administrador
-2. Ve a **Ajustes → Negocio** e ingresa: nombre, dirección, teléfono, impuesto, moneda
-3. En **Ajustes → Usuarios** crea usuarios para tus cajeros/supervisores
+Electron · React · TypeScript · SQLite · IPC
 
-### Gestión de productos
-- **Productos**: Agrega, edita, importa/exporta desde Excel
-- **Categorías**: Organiza tus productos
-- **Inventario**: El stock se actualiza automáticamente al vender
+## 📥 Descarga
 
-### Ventas (POS)
-1. Selecciona o busca productos (código de barras, nombre)
-2. Ajusta cantidades
-3. Selecciona cliente (opcional)
-4. Elige método de pago: Efectivo / Transferencia / Mixto
-5. Cobrar e imprimir ticket
+Instalador para Windows (32 y 64 bits) disponible en [Releases](https://github.com/AglezDev/FlexPOS/releases).
 
-### Turnos de caja
-- **Abrir turno**: Ingresa monto inicial de efectivo
-- **Vender**: Las ventas se registran en el turno activo
-- **Cerrar turno**: Arqueo ciego (no muestra monto esperado), ingresa conteo real
+## 👨‍💻 Autor
 
-### Clientes
-- Registra clientes con nombre, teléfono, NIT
-- Límite de crédito y control de deuda
-- Historial de compras por cliente
-
-### Reportes
-- Dashboard con KPIs en tiempo real
-- Ventas por período
-- Productos más/menos vendidos
-- Stock bajo
-
-## 🔄 Actualizaciones
-
-El sistema verifica automáticamente nuevas versiones en **Ajustes → Actualizar** (solo administrador). Si hay internet, consulta GitHub Releases y muestra si hay una versión más nueva disponible.
-
-## 🛡️ Seguridad
-
-- Base de datos SQLite local encriptada
-- PIN para acceso de usuarios
-- Bitácora inmutable de todas las acciones críticas
-- Cierre de caja "ciego" para prevenir manipulaciones
-
-## 💻 Requisitos
-
-- Windows 10/11 (32 o 64 bits)
-- 4 GB RAM mínimo
-- 500 MB espacio en disco
-- Resolución 1366x768 o superior
-
-## 📞 Soporte
-
-Para soporte técnico o consultas comerciales, contacta a través de los canales oficiales de ADNova Design.
-
----
-
-**FlexPOS v1.0.0** — Desarrollado por ADNova Design
+**Arquímedes González** — Full Stack & Cross-Platform Developer
+📧 arqgonzcor@gmail.com · 💼 [github.com/AglezDev](https://github.com/AglezDev)
